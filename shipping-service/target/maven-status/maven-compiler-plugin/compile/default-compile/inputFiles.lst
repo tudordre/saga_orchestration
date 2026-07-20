@@ -1,0 +1,10 @@
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/ShippingServiceApplication.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/config/KafkaConfig.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/domain/ProcessedEvent.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/domain/Shipment.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/domain/ShipmentStatus.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/messaging/ShippingCommandListener.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/messaging/ShippingEventPublisher.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/repository/ProcessedEventRepository.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/repository/ShipmentRepository.java
+/Users/tudor/wrk/java/saga_orchestration/shipping-service/src/main/java/com/saga/shipping/service/IdempotencyService.java

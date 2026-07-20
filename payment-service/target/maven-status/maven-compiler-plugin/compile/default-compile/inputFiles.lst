@@ -1,0 +1,10 @@
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/PaymentServiceApplication.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/config/KafkaConfig.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/domain/Payment.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/domain/PaymentStatus.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/domain/ProcessedEvent.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/messaging/PaymentCommandListener.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/messaging/PaymentEventPublisher.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/repository/PaymentRepository.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/repository/ProcessedEventRepository.java
+/Users/tudor/wrk/java/saga_orchestration/payment-service/src/main/java/com/saga/payment/service/IdempotencyService.java

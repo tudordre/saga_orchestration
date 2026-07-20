@@ -1,0 +1,12 @@
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/InventoryServiceApplication.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/config/KafkaConfig.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/domain/ProcessedEvent.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/domain/ProductStock.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/domain/Reservation.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/domain/ReservationStatus.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/messaging/InventoryCommandListener.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/messaging/InventoryEventPublisher.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/repository/ProcessedEventRepository.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/repository/ProductStockRepository.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/repository/ReservationRepository.java
+/Users/tudor/wrk/java/saga_orchestration/inventory-service/src/main/java/com/saga/inventory/service/IdempotencyService.java

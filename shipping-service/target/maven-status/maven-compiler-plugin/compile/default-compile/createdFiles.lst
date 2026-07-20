@@ -1,0 +1,12 @@
+com/saga/shipping/ShippingServiceApplication.class
+com/saga/shipping/domain/Shipment$ShipmentBuilder.class
+com/saga/shipping/messaging/ShippingEventPublisher.class
+com/saga/shipping/domain/ShipmentStatus.class
+com/saga/shipping/messaging/ShippingCommandListener.class
+com/saga/shipping/domain/ProcessedEvent.class
+com/saga/shipping/config/KafkaConfig.class
+com/saga/shipping/repository/ProcessedEventRepository.class
+com/saga/shipping/domain/ProcessedEvent$ProcessedEventBuilder.class
+com/saga/shipping/domain/Shipment.class
+com/saga/shipping/service/IdempotencyService.class
+com/saga/shipping/repository/ShipmentRepository.class

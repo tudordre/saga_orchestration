@@ -1,0 +1,7 @@
+com/saga/product/ProductServiceApplication.class
+com/saga/product/api/dto/ProductResponse$ProductResponseBuilder.class
+com/saga/product/repository/ProductRepository.class
+com/saga/product/api/dto/ProductResponse.class
+com/saga/product/api/ProductController.class
+com/saga/product/domain/Product$ProductBuilder.class
+com/saga/product/domain/Product.class

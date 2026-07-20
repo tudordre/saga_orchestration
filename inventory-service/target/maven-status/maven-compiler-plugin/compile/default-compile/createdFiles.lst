@@ -1,0 +1,15 @@
+com/saga/inventory/domain/ReservationStatus.class
+com/saga/inventory/domain/Reservation$ReservationBuilder.class
+com/saga/inventory/repository/ReservationRepository.class
+com/saga/inventory/repository/ProcessedEventRepository.class
+com/saga/inventory/InventoryServiceApplication.class
+com/saga/inventory/messaging/InventoryEventPublisher.class
+com/saga/inventory/service/IdempotencyService.class
+com/saga/inventory/domain/ProcessedEvent$ProcessedEventBuilder.class
+com/saga/inventory/domain/Reservation.class
+com/saga/inventory/repository/ProductStockRepository.class
+com/saga/inventory/messaging/InventoryCommandListener.class
+com/saga/inventory/domain/ProductStock$ProductStockBuilder.class
+com/saga/inventory/domain/ProcessedEvent.class
+com/saga/inventory/config/KafkaConfig.class
+com/saga/inventory/domain/ProductStock.class
