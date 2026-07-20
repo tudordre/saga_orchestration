@@ -2,7 +2,7 @@
 
 E-commerce demo using the **Saga Pattern (orchestration)**: Spring Boot microservices, Apache Kafka, MySQL (database-per-service), all running in Docker Compose.
 
-Unlike [saga_choreography](../saga_choreography), a central **saga-orchestrator** owns the workflow: it sends commands and reacts to replies. Participant services (payment, inventory, shipping) do not listen to each other.
+Unlike Saga Choreography, a central **saga-orchestrator** owns the workflow: it sends commands and reacts to replies. Participant services (payment, inventory, shipping) do not listen to each other.
 
 ## Architecture
 
